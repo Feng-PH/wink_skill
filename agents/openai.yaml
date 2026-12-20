@@ -1,0 +1,13 @@
+interface:
+  display_name: 字入镜 · 动漫短剪
+  short_description: 把歌词变成画面动作，编排人物揭示、动效排字、声音停顿和逐帧剪辑表
+  default_prompt: 用 $cut-lyric-mad 把这段音乐和素材做成一版动漫短剪方案，给出切点、动效关键帧和声音设计。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
