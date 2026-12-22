@@ -1,7 +1,7 @@
 interface:
   display_name: 字入镜 · 动漫短剪
-  short_description: 按分镜与手法确认、过程图与逐镜确认、成品与工程交付三步编排 wink 式动漫短剪
-  default_prompt: 用 $cut-lyric-mad 制作这段动漫短剪：第一步先出分镜图和剪辑手法等我确认，第二步给剪辑过程图和每个镜头确认，第三步输出成品、剪辑工程和各个分镜图。
+  short_description: 按风格定调、分镜与手法确认、过程图与逐镜确认、成品与工程交付推进 wink 式动漫短剪
+  default_prompt: 用 $cut-lyric-mad 制作这段动漫短剪：初始先帮我推荐或确认画面风格，再按第一步分镜图与剪辑手法确认、第二步剪辑过程图与逐镜确认、第三步输出成品、剪辑工程和各个分镜图推进。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
